@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — TabStash</title>
+<meta name="description" content="TabStash stores everything on your own computer. No account, no server, no analytics.">
+<style>
+  /*
+    One file, no dependencies, no fonts fetched, no analytics. A privacy policy
+    that phoned a CDN to render would be a poor advertisement for itself.
+  */
+  :root {
+    --bg: #fbfbfa; --panel: #fff; --fg: #1b1b19; --muted: #6f6f6a;
+    --line: #e6e5e1; --accent: #3b6ef5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131316; --panel: #1b1b1f; --fg: #ededea; --muted: #8f8f89;
+      --line: #2b2b30; --accent: #7aa2ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+  h1 { font-size: 2rem; letter-spacing: -0.02em; margin: 0 0 .25rem; }
+  h2 {
+    font-size: 1.25rem; letter-spacing: -0.01em;
+    margin: 2.5rem 0 .75rem; padding-top: 1.5rem; border-top: 1px solid var(--line);
+  }
+  .lede { color: var(--muted); margin: 0 0 2rem; }
+  .updated { color: var(--muted); font-size: .875rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .5rem 0; }
+  strong { font-weight: 650; }
+  table { border-collapse: collapse; width: 100%; margin-top: 1rem; font-size: .9375rem; }
+  th, td { text-align: left; padding: .625rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 650; }
+  code {
+    background: var(--panel); border: 1px solid var(--line); border-radius: .375rem;
+    padding: .1rem .35rem; font-size: .875em;
+  }
+  .callout {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 1rem; padding: 1.25rem 1.5rem; margin: 1.5rem 0;
+  }
+  .callout p:first-child { margin-top: 0; }
+  .callout p:last-child { margin-bottom: 0; }
+  footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; }
+  a { color: var(--accent); }
+  /* Wide tables scroll themselves rather than making the page scroll. */
+  .scroll { overflow-x: auto; }
+
+  /*
+    The call to action on the Pro page. White on the light accent is thin in
+    dark mode, so the button's foreground is a token of its own rather than a
+    hard-coded #fff.
+  */
+  :root { --btn-fg: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --btn-fg: #131316; } }
+  .actions { margin: 1.75rem 0 .5rem; }
+  .btn {
+    display: inline-block; background: var(--accent); color: var(--btn-fg);
+    text-decoration: none; font-weight: 650; padding: .75rem 1.375rem;
+    border-radius: .75rem;
+  }
+  .btn:hover { opacity: .9; }
+
+  /*
+    The drawings on the new tab page.
+
+    Line art rather than screenshots: a screenshot of Chrome's own interface is
+    Google's to license, it would date the moment Chrome is restyled, and it
+    would be the only thing on these pages that is not a single self-contained
+    file. A diagram that names the button you are looking for survives a redesign
+    that a picture of it does not.
+  */
+  figure { margin: 1.5rem 0; }
+  figure svg { display: block; width: 100%; height: auto; max-width: 34rem; }
+  figcaption {
+    margin-top: .625rem; color: var(--muted); font-size: .8125rem;
+    max-width: 34rem;
+  }
+  .steps { counter-reset: step; padding-left: 0; list-style: none; }
+  .steps > li {
+    counter-increment: step; position: relative;
+    padding-left: 2.25rem; margin: 1rem 0;
+  }
+  .steps > li::before {
+    content: counter(step);
+    position: absolute; left: 0; top: .0625rem;
+    width: 1.625rem; height: 1.625rem; border-radius: 999px;
+    background: var(--accent); color: var(--btn-fg);
+    font-size: .8125rem; font-weight: 700;
+    display: grid; place-items: center;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>TabStash — Privacy Policy</h1>
+<p class="updated">Last updated: 27 August 2026</p>
+<p class="lede">TabStash does not collect, transmit, sell, or share any of your data. There is no account, no server, and no analytics. This policy is short because there is very little to describe.</p>
+<h2>What TabStash stores</h2>
+<p>Everything TabStash knows is stored <strong>on your own computer</strong>, inside your Chrome profile, using the browser's own local storage:</p>
+<ul>
+<li>The URLs and page titles of tabs <strong>you chose to save</strong>, along with anything you added to them yourself — notes, tags, stars, reminders, and which column you filed them under.</li>
+<li>Sites you pinned to the Home page, and any name or colour you gave a site.</li>
+<li>Daily snapshots of your saved lists ("versions") — up to 14 of them, and none older than 30 days — so you can go back.</li>
+<li>Deleted items, kept in a trash for 7 days before being removed.</li>
+<li>A history of changes you made, so that actions can be undone. Capped at the most recent 20,000 entries.</li>
+<li>Which board column a page was last filed in, remembered by address for 90 days so that re-saving a page you had already sorted does not lose the sort.</li>
+<li>Your settings.</li>
+<li>A licence key, if a future paid version ever adds one and you enter it.</li>
+<li>A count of how many tabs have been closed or unloaded, used to show the memory figure.</li>
+</ul>
+<h2>What TabStash does not do</h2>
+<ul>
+<li><strong>It does not read the contents of your pages.</strong> It requests no host permissions and injects no scripts into any website, so it has no technical ability to do so.</li>
+<li><strong>It does not observe your browsing.</strong> It reads the URL and title of open tabs at the moment you ask it to save them, and to count them for the buttons. It keeps no record of pages you did not save.</li>
+<li><strong>It does not send anything anywhere.</strong> The extension contains no networking code — no <code>fetch</code>, no request of any kind. Nothing is uploaded, synced, or backed up to any service, including ours. Your settings use Chrome's <em>local</em> storage and are never synced to your Google account.</li>
+<li><strong>It will not phone home if it ever has a paid version.</strong> Every feature is free today. The licence machinery that exists is built to be checked on your own machine — a key carries a signature the extension verifies against a public key bundled inside it — so there is no activation server, no check on start-up, and no way for us to see that you are using it. The promise above is not one a paid tier would ever be allowed to break.</li>
+<li><strong>It does not use third-party services.</strong> Site icons come from Chrome's own built-in favicon service, specifically so that your URLs are not sent to an external favicon server.</li>
+</ul>
+<h2>The diagnostics log</h2>
+<p>Settings contains a local diagnostics log recording recent actions — counts, identifiers, and hostnames — so that you can copy it and send it to us <strong>by hand</strong> if you want to report a problem. It holds no page content, it is capped at the most recent 200 entries, and it never leaves your machine on its own.</p>
+<h2>Your data is yours — and a word about backup files</h2>
+<p><strong>Settings → Backup and restore → Export JSON</strong> gives you the complete contents as a file, at any time: every saved link and title, your notes, tags, stars and reminders, your pinned sites and site names, and your settings.</p>
+<p>That file is <strong>plain text and is not encrypted</strong>. It is a complete record of everything you have saved, and some links are more than a record — a password-reset link, a "sign in with this link" email, or an "anyone with the link" document share is itself a key to something. Treat an exported backup with the same care as the pages it points to: keep it somewhere private, and think twice before putting it in a shared or cloud-synced folder.</p>
+<p>Removing the extension deletes everything it stored, permanently and locally. There is no copy anywhere else, because there never was one.</p>
+<h2>Permissions</h2>
+<div class="scroll">
+<table>
+<tr><th>Permission</th><th>Why</th></tr>
+<tr><td><code>tabs</code></td><td>To read the URL and title of tabs you save, and to close, move and unload them.</td></tr>
+<tr><td><code>tabGroups</code></td><td>To keep your tab groups intact when merging windows, and to group restored tabs by site.</td></tr>
+<tr><td><code>storage</code></td><td>To store your settings.</td></tr>
+<tr><td><code>unlimitedStorage</code></td><td>So a large stash is not silently truncated by the default quota.</td></tr>
+<tr><td><code>alarms</code></td><td>To run the idle-tab sweep and the daily version snapshot.</td></tr>
+<tr><td><code>favicon</code></td><td>To show site icons using Chrome's own service instead of a third party's.</td></tr>
+<tr><td><code>contextMenus</code></td><td>To add "Stash this tab" to the right-click menu.</td></tr>
+<tr><td><code>downloads</code></td><td>To save the weekly backup file into Downloads / TabStash — a copy of your stash that survives even the browser losing its own storage. It writes backup files; it never reads, touches or sees your other downloads. Turn the weekly file off in Settings and the permission sits unused.</td></tr>
+<tr><td><code>notifications</code> <em>(optional)</em></td><td>To show a desktop notification for a reminder you set. Requested only when you first create one, and declined it still works — the reminder appears in the manager instead.</td></tr>
+<tr><td><code>system.memory</code> <em>(optional)</em></td><td>To show how much RAM this computer has free, in the meter on the Home page. Requested only when you press "Show memory", never at install. It reads the machine's total and free memory and displays them; nothing is stored and nothing is sent. It cannot see what any program is using, including Chrome.</td></tr>
+<tr><td><code>topSites</code> <em>(optional)</em></td><td>To show your most-visited sites on the Home page. Requested only when you press "Show most visited", never at install. The list is read from Chrome and displayed; it is not stored and not sent anywhere. Decline it and the rest of the Home page works unchanged.</td></tr>
+</table>
+</div>
+<p>All three optional permissions can be withdrawn at any time from <code>chrome://extensions</code> without uninstalling anything.</p>
+<h2>Children</h2>
+<p>TabStash is a general-purpose utility and is not directed at children. It collects nothing from anyone, of any age.</p>
+<h2>Changes</h2>
+<p>If this policy ever changes, the updated version will be published at this address, with a new date at the top.</p>
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to the address listed on the extension's Chrome Web Store page.</p>
+
+<footer>
+  TabStash is made by Atlanticscape.
+  <br><a href="./">Privacy</a>
+</footer>
+
+</div>
+</body>
+</html>
